@@ -115,6 +115,7 @@
             LogInBtn.TabIndex = 3;
             LogInBtn.Text = "Log In";
             LogInBtn.UseVisualStyleBackColor = true;
+            LogInBtn.Click += LogInBtn_Click;
             // 
             // PasswordTextBox
             // 

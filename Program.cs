@@ -3,19 +3,19 @@
 Design a mini learning management for Teacher Role. 
 
 Allow the Teacher to login. If the User id is “Teacher” and password “Admin” allow the user to get into the system and open another form. 
+Write class for Student and include necessary properties in them.
+Use any suitable generic collection to create a mock of student data.
+
 
 Allow teacher to add student with following fields:
 Student Id
 Student name
 GPA
 
-Use any suitable generic list to save students in it.
-Save the details of the student with highest GPA in a text file.
 Allow teacher to delete the student.
 
-* Write class for Student and include necessary properties in them.
-**If you want more properties in Student add them as needed.
- */
+//Save the details of the student with highest GPA in a text file.
+*/
 
 namespace Assignment_4._2
 {
