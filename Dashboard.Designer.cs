@@ -37,7 +37,9 @@
             // 
             // StudentsGridView
             // 
+            StudentsGridView.AutoGenerateColumns = false;
             StudentsGridView.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            StudentsGridView.DataSource = bindingSource1;
             StudentsGridView.Location = new Point(12, 12);
             StudentsGridView.Name = "StudentsGridView";
             StudentsGridView.Size = new Size(442, 415);
